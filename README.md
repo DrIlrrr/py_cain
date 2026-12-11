@@ -1,7 +1,9 @@
 # py_cain
 
-Python scripts and Jupyter notebooks for running CAIN simulations and
-analyzing electron and photon beam data.
+Scripts for parallel CAIN simulations and automated results analysis.
+
+This project includes Python scripts and Jupyter notebooks for running CAIN
+simulations and analyzing electron and photon beam data.
 
 ## Contents
 
